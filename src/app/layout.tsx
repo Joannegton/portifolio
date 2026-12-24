@@ -11,18 +11,18 @@ import { ThemeProvider } from "@/components/themeProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Wellington Tavares Galbarini - Desenvolvedor Full Stack & Professor",
+  title: "Wellington Tavares Galbarini - Desenvolvedor Full-stack TypeScript pleno",
   description:
-    "Desenvolvedor Full Stack, Professor, Palestrante e Criador de Projetos com Foco em Tecnologia e Matemática",
+    "Desenvolvedor Full-stack TypeScript pleno: NestJS, React, Node e Docker. Modernização do Cliqq na VerdeCard e criador do Morada.",
   keywords: [
-    "desenvolvedor",
-    "professor",
-    "full stack",
-    "tecnologia",
+    "desenvolvedor full-stack",
+    "TypeScript",
+    "NestJS",
+    "React",
+    "Node.js",
+    "pleno",
     "Joannegton",
-    "matemática",
-    "programação",
-    "educação",
+    "Guarulhos",
   ],
   authors: [
     {
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   publisher: "Joannegton",
   openGraph: {
     title:
-      "Wellington Tavares Galbarini - Desenvolvedor Full Stack & Professor",
+      "Wellington Tavares Galbarini - Desenvolvedor Full-stack TypeScript pleno",
     description:
-      "Professor, Desenvolvedor Full Stack, Palestrante e Criador de Projetos com Foco em Tecnologia e Matemática",
+      "Desenvolvedor Full-stack TypeScript pleno: NestJS, React, Node e Docker. Modernização do Cliqq na VerdeCard e criador do Morada.",
     type: "website",
     locale: "pt_BR",
     siteName: "Joannegton - Portfólio",
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Wellington Tavares Galbarini - Desenvolvedor Full Stack & Professor",
+      "Wellington Tavares Galbarini - Desenvolvedor Full-stack TypeScript pleno",
     description:
-      "Professor, Desenvolvedor Full Stack, Palestrante e Criador de Projetos com Foco em Tecnologia e Matemática",
+      "Desenvolvedor Full-stack TypeScript pleno: NestJS, React, Node e Docker. Modernização do Cliqq na VerdeCard e criador do Morada.",
   },
 };
 

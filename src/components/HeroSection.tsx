@@ -77,8 +77,8 @@ export function HeroSection({
           >
             <div className="whitespace-normal break-words">
               <span className="typing-animation">
-                Desenvolvedor Full Stack, Professor, Palestrante e Criador de
-                Projetos com Foco em Tecnologia e Matemática
+                Desenvolvedor Full-stack TypeScript pleno | NestJS • React •
+                Node
               </span>
             </div>
           </motion.div>
