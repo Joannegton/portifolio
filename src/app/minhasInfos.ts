@@ -51,31 +51,21 @@ const informacoesContato = [
   {
     icone: MapPin,
     titulo: "Localização",
-    valor: "São Paulo, SP - Brasil",
+    valor: "Guarulhos, SP - Brasil",
     href: "#",
   },
 ];
 
+// Foco: Full-stack TypeScript. Flutter foi só curso (sem experiência
+// profissional), por isso não entra como tecnologia dominada.
 const habilidades = [
-  "ReactJs",
-  "NextJs",
-  "NestJs",
-  "TypeScript",
-  "DDD",
-  "TypeORM",
-  "Kafka",
-  "MongoDB",
-  "PostgreSQL",
-  "Firebase",
-  "Flutter",
-  "Kotlin",
-  "Python",
-  "N8n",
-  "OpenAI",
-  "Gemini",
-  "Machine Learning",
-  "Zoho",
-  "GeoGebra",
+  // Backend
+  "NestJS", "Node.js", "TypeScript", "PostgreSQL", "TypeORM",
+  "Kafka", "Redis", "Docker", "Kubernetes", "APIs REST",
+  // Frontend
+  "React", "Next.js", "Tailwind CSS",
+  // Qualidade e arquitetura
+  "DDD", "Clean Architecture", "Testes automatizados", "CI/CD",
 ];
 
 export interface Destaques {
@@ -88,29 +78,30 @@ export interface Destaques {
 const destaques = [
   {
     icon: Code,
-    titulo: "Desenvolvedor Full Stack",
-    descricao: "Criação de soluções completas com foco em web, mobile e IA.",
+    titulo: "Full-stack TypeScript pleno",
+    descricao:
+      "NestJS, React e Node em produção: modernização do Cliqq (Java legado para NestJS/React) na VerdeCard.",
     cor: "from-purple-500 to-pink-500",
   },
   {
-    icon: Users,
-    titulo: "Professor & Multiplicador",
+    icon: Rocket,
+    titulo: "Backend e arquitetura",
     descricao:
-      "Formador de professores e mentor de alunos em tecnologia e matemática.",
+      "APIs REST, DDD, Clean Architecture, PostgreSQL, Kafka, Redis e deploys em Kubernetes.",
     cor: "from-blue-500 to-cyan-500",
   },
   {
     icon: Brain,
-    titulo: "Projetos com Saúde Mental",
+    titulo: "Produtos próprios",
     descricao:
-      "Criador do Psy, terapeuta virtual com IA para suporte emocional e social.",
+      "Morada (PWA para portarias), ecossistema de microsserviços de autenticação e este portfólio em K3s próprio.",
     cor: "from-green-500 to-emerald-500",
   },
   {
     icon: BookOpen,
-    titulo: "Educação Inovadora",
+    titulo: "Base em matemática",
     descricao:
-      "Gamificação, plataformas educacionais e uso de IA na aprendizagem.",
+      "Licenciatura e especialização em Matemática Financeira: raciocínio quantitativo aplicado a regras de negócio.",
     cor: "from-orange-500 to-red-500",
   },
 ];
@@ -121,12 +112,12 @@ export type Estatistica = {
   rotulo: string;
 };
 const estatisticas: Estatistica[] = [
-  { numero: "40+", rotulo: "Projetos Desenvolvidos", icone: Rocket },
-  { numero: "700+", rotulo: "Alunos Impactados", icone: Users },
-  { numero: "5+", rotulo: "Anos de Experiência", icone: Zap },
+  { numero: "3+", rotulo: "Anos com TypeScript", icone: Zap },
+  { numero: "1", rotulo: "Sistema em produção (Cliqq)", icone: Rocket },
+  { numero: "6", rotulo: "Projetos em destaque", icone: Code },
   {
-    numero: `${habilidades.length}+`,
-    rotulo: "Tecnologias Dominadas",
+    numero: `${habilidades.length}`,
+    rotulo: "Tecnologias no foco full-stack",
     icone: Sparkles,
   },
 ];
@@ -155,11 +146,11 @@ const formacaoAcademica = [
 
 const experienciaProfissional = [
   {
-    cargo: "Desenvolvedor Full Stack",
+    cargo: "Desenvolvedor Full-stack TypeScript",
     empresa: "VerdeCard Instituição de Pagamento S.A.",
     periodo: "2024 - Presente",
     descricao:
-      "Desenvolvimento de aplicações web e mobile, APIs RESTful e soluções em nuvem",
+      "Modernização do sistema de pré-venda Cliqq: migração de funcionalidades legadas em Java para back-end NestJS e front-end React, APIs REST e regras de negócio de pedidos, negociações e modalidades de pagamento, com DDD, Clean Architecture e deploys em Kubernetes (Rancher).",
   },
   {
     cargo: "Professor de Matemática e Programação",
@@ -211,185 +202,76 @@ export interface Projeto {
 }
 const projetos: Projeto[] = [
   {
-    titulo: "Maleficis Tattoo",
+    titulo: "Morada — Portaria Encomendas",
     descricao:
-      "Meu primeiro projeto da faculdade, foi inspirado nos trabalhos da minha esposa, que é tatuadora. O site foi desenvolvido com HTML, Css, JavaScript e Java Jsp, e tem como objetivo apresentar o portfólio dela.",
-    imagem: "/assets/maleficis_tattoo.png",
-    tecnologias: ["HTML", "CSS", "JavaScript", "Java Jsp"],
-    github: "https://github.com/Joannegton/Maleficis_tattoo",
-    demo: "https://joannegton.github.io/Maleficis_tattoo/",
+      "PWA para portarias: registro de encomendas com leitura de etiqueta, notificação ao morador, retirada com assinatura na tela, histórico de auditoria e backup criptografado, com servidor de sincronização opcional.",
+    imagem: "/placeholder.svg?height=200&width=300",
+    tecnologias: ["TypeScript", "PWA", "Node.js", "Testes automatizados"],
+    github: "https://github.com/Joannegton/Morada",
+    demo: "https://github.com/Joannegton/Morada",
     categoria: "Full Stack",
     categorias: ["web", "api"],
-    data: "12/2023",
+    data: "12/2026",
   },
   {
-    titulo: "Sistema de avaliação de creditos",
+    titulo: "Ecossistema de microsserviços de autenticação",
     descricao:
-      "Api para avaliação de crédito, desenvolvida com Java Spring Boot. A api é capaz de avaliar o crédito de um cliente, também listar os clientes com crédito aprovado. Projeto de base para aprendizado de Spring Boot.",
-    imagem: "/assets/api.jpg",
-    tecnologias: ["Java", "Spring Boot", "CleanCode", "Arquitetura Hexagonal"],
-    github: "https://github.com/Joannegton/api_springboot",
-    demo: "https://github.com/Joannegton/api_springboot",
+      "Auth-Hub (IdP em NestJS/DDD), banco PostgreSQL em Docker com acesso externo só via túnel SSH e interface Next.js, interligados como ecossistema de microsserviços.",
+    imagem: "/placeholder.svg?height=200&width=300",
+    tecnologias: ["NestJS", "TypeScript", "Next.js", "PostgreSQL", "Docker", "DDD"],
+    github: "https://github.com/Joannegton/auth",
+    demo: "https://github.com/Joannegton/auth",
     categoria: "Backend",
-    categorias: ["api"],
-    data: "12/2023",
+    categorias: ["api", "web"],
+    data: "12/2026",
   },
   {
-    titulo: "Dashboard Nextjs",
+    titulo: "Marketplace Multi-ONG",
     descricao:
-      "Painel administrativo para visualização de dados com gráficos interativos e sistema de autenticação.",
-    imagem: "/assets/api.jpg",
-    tecnologias: ["NextJs", "TypeScript", "Tailwind CSS", "PostgreSQL"],
-    github: "https://github.com/Joannegton/dashboard-nextjs/tree/main",
-    demo: "https://dashboard-nextjs-eight-pink.vercel.app/",
+      "Marketplace multi-ONG com catálogo, pedidos e gestão para organizações sociais.",
+    imagem: "/placeholder.svg?height=200&width=300",
+    tecnologias: ["TypeScript", "NestJS", "React", "PostgreSQL"],
+    github: "https://github.com/Joannegton/marketplace-multi-ong",
+    demo: "https://github.com/Joannegton/marketplace-multi-ong",
     categoria: "Full Stack",
-    categorias: ["web"],
-    data: "05/2024",
+    categorias: ["web", "api"],
+    data: "12/2026",
   },
   {
-    titulo: "Psy - Terapeuta Virtual",
+    titulo: "SpeakRooms — Plataforma de conversação",
     descricao:
-      "Aplicativo de apoio emocional com IA empática, capaz de conversar com o usuário, sugerir profissionais e promover o autocuidado.",
-    imagem: "/assets/psy.png",
-    tecnologias: [
-      "Flutter",
-      "Firebase",
-      "OpenAI/Gemini API",
-      "Node.js",
-      "Firestore",
-    ],
-    github:
-      "https://github.com/Joannegton/psy_terapeuta_virtual/tree/gemini-api", //arrumar no github para a main(desatualizada)
-    demo: "https://drive.google.com/drive/folders/1TIPXgQI4f-3QaV8vPWJKFaBxDNTY-Nfo?usp=sharing",
-    categoria: "Mobile App",
-    categorias: ["mobile", "ai"],
-    data: "07/2025",
+      "Plataforma de salas de conversação full-stack, com ambiente reproduzível via Docker Compose.",
+    imagem: "/placeholder.svg?height=200&width=300",
+    tecnologias: ["TypeScript", "React", "Node.js", "Docker Compose"],
+    github: "https://github.com/Joannegton/SpeakRooms-FullStack",
+    demo: "https://github.com/Joannegton/SpeakRooms-FullStack",
+    categoria: "Full Stack",
+    categorias: ["web", "api"],
+    data: "12/2026",
   },
   {
-    titulo: "Need Drone Front",
+    titulo: "botFinancaSheet",
     descricao:
-      "Interface web para unir pessoas que necessitam de drones para alguma coisa e pessoas que oferecem serviços com drones.",
-    imagem: "/assets/needDrone.jpg",
-    tecnologias: ["ReactJs", "TypeScript", "CSS", "Motion"],
-    github: "https://github.com/Joannegton/needDrone_front",
-    demo: "https://need-drone-front.vercel.app/",
-    categoria: "Frontend",
-    categorias: ["api", "web"],
-    data: "03/2024",
-  },
-  {
-    titulo: "Need Drone API",
-    descricao:
-      "Api para integrar a interface web com o backend, unindo pessoas que necessitam de drones para alguma coisa e pessoas que oferecem serviços com drones.",
-    imagem: "/assets/needDrone.jpg",
-    tecnologias: ["JavaScript", "Node.js", "Express", "MongoDB", "JWT"],
-    github: "https://github.com/Joannegton/needDrone_back",
-    demo: "https://github.com/Joannegton/needDrone_back",
+      "Bot de finanças pessoais integrado a planilhas, para registrar e acompanhar gastos.",
+    imagem: "/placeholder.svg?height=200&width=300",
+    tecnologias: ["TypeScript", "Node.js", "APIs REST"],
+    github: "https://github.com/Joannegton/botFinancaSheet",
+    demo: "https://github.com/Joannegton/botFinancaSheet",
     categoria: "Backend",
-    categorias: ["api", "web"],
-    data: "03/2024",
-  },
-  {
-    titulo: "Need Drone APP",
-    descricao:
-      "App ganhador do melhor projeto do semestre da Universidade, pensado para pessoas que necessitam de drones para alguma coisa e pessoas que oferecem serviços com drones.",
-    imagem: "/assets/need_drone_app.png",
-    tecnologias: ["Java", "Android", "XML", "Retrofit"],
-    github: "https://github.com/Joannegton/NeedDroneApp",
-    demo: "https://github.com/Joannegton/NeedDroneApp",
-    categoria: "Mobile",
-    categorias: ["mobile"],
-    data: "08/2024",
-  },
-  {
-    titulo: "Dia dos namorados",
-    descricao:
-      "Minha esposa gosta de cartas, mas decidi fazer algo diferente esse ano, aproveitando para treinar animações e estilização complexa.",
-    imagem: "/assets/nams.png",
-    tecnologias: ["React", "TypeScript", "Vite", "Tailwind CSS", "Motion"],
-    github: "https://github.com/Joannegton/nams",
-    demo: "https://keylacha.vercel.app",
-    categoria: "Frontend",
-    categorias: ["web"],
-    data: "05/2025",
-  },
-  {
-    titulo: "Curso de NodeJs e Express",
-    descricao:
-      "Material didático abrangente para ensino de criação de APIs com exercícios práticos e projetos reais, utilizados para palestrar sobre desenvolvimento backend na Universidade.",
-    imagem: "/assets/curso.jpeg",
-    tecnologias: ["NodeJs", "Express", "PostgreSQL", "Clean Code"],
-    github: "https://github.com/Joannegton/Curso-NodeJs",
-    demo: "https://github.com/Joannegton/Curso-NodeJs",
-    categoria: "Educacional",
     categorias: ["api"],
-    data: "04/2025",
-  },
-  // {
-  //   titulo: "API de Gamificação Educacional",
-  //   descricao:
-  //     "Sistema completo de pontuação, conquistas e rankings para plataformas educacionais com mecânicas de jogos.",
-  //   imagem: "/placeholder.svg?height=200&width=300",
-  //   tecnologias: ["PHP", "Laravel", "MySQL", "Redis", "WebSockets"],
-  //   github: "https://github.com",
-  //   demo: "https://api-docs.com",
-  //   categoria: "Backend",
-  //   categorias: ["api"],
-  //   data: "09/2024",
-  // },
-  // {
-  //   titulo: "API de Gestão Escolar Completa",
-  //   descricao:
-  //     "API RESTful robusta para gerenciamento completo de instituições de ensino: alunos, professores, notas e frequência.",
-  //   imagem: "/placeholder.svg?height=200&width=300",
-  //   tecnologias: ["Node.js", "Express", "MongoDB", "JWT", "Swagger", "Redis"],
-  //   github: "https://github.com",
-  //   demo: "https://api-docs.com",
-  //   categoria: "Backend",
-  //   categorias: ["api"],
-  //   data: "12/2024",
-  // },
-  {
-    titulo: "Simulador Interativo de Funções Matemáticas",
-    descricao:
-      "Ferramenta educacional avançada em GeoGebra para visualização dinâmica de funções matemáticas complexas.",
-    imagem: "/placeholder.svg?height=200&width=300",
-    tecnologias: ["GeoGebra", "JavaScript", "HTML5", "CSS3", "WebGL"],
-    github: "https://github.com",
-    demo: "https://geogebra.org",
-    categoria: "Educacional",
-    categorias: ["web"],
-    data: "04/2024",
+    data: "12/2026",
   },
   {
-    titulo: "EduBot - Assistente Virtual Educacional",
+    titulo: "Este portfólio (joannegton.com)",
     descricao:
-      "Chatbot inteligente para dúvidas acadêmicas usando GPT-4, base de conhecimento personalizada e integração com plataformas de ensino.",
+      "Next.js 15 + TypeORM + PostgreSQL + JWT, CMS com admin próprio, deploy em cluster K3s próprio com Traefik, Cloudflare Tunnel e CI/CD no GitHub Actions.",
     imagem: "/placeholder.svg?height=200&width=300",
-    tecnologias: ["Python", "OpenAI API", "LangChain", "Streamlit", "Pinecone"],
-    github: "https://github.com",
-    demo: "https://chatbot-demo.com",
-    categoria: "IA/ML",
-    categorias: ["ai"],
-    data: "12/2024",
-  },
-  {
-    titulo: "Sistema de Recomendação Inteligente",
-    descricao:
-      "IA avançada para recomendação personalizada de conteúdos educacionais baseada no perfil e histórico do aluno.",
-    imagem: "/placeholder.svg?height=200&width=300",
-    tecnologias: [
-      "Python",
-      "TensorFlow",
-      "Pandas",
-      "Scikit-learn",
-      "Apache Spark",
-    ],
-    github: "https://github.com",
-    demo: "https://demo.com",
-    categoria: "IA/ML",
-    categorias: ["ai"],
-    data: "12/2024",
+    tecnologias: ["Next.js", "TypeScript", "PostgreSQL", "Kubernetes", "Docker", "CI/CD"],
+    github: "https://github.com/Joannegton/portifolio",
+    demo: "https://joannegton.com",
+    categoria: "Full Stack",
+    categorias: ["web", "api"],
+    data: "12/2026",
   },
 ];
 
