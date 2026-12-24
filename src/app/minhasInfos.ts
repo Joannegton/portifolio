@@ -4,7 +4,6 @@ import {
   Code,
   Rocket,
   Sparkles,
-  Users,
   Zap,
   GraduationCap,
   Heart,
