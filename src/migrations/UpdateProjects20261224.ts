@@ -9,7 +9,7 @@ const novosProjetos = [
     titulo: "Morada — Portaria Encomendas",
     descricao:
       "PWA para portarias: registro de encomendas com leitura de etiqueta, notificação ao morador, retirada com assinatura na tela, histórico de auditoria e backup criptografado, com servidor de sincronização opcional.",
-    imagem: "/placeholder.svg?height=200&width=300",
+    imagem: "/projects/morada.svg",
     tecnologias: ["TypeScript", "PWA", "Node.js", "Testes automatizados"],
     github: "https://github.com/Joannegton/Morada",
     demo: "https://github.com/Joannegton/Morada",
@@ -21,7 +21,7 @@ const novosProjetos = [
     titulo: "Ecossistema de microsserviços de autenticação",
     descricao:
       "Auth-Hub (IdP em NestJS/DDD), banco PostgreSQL em Docker com acesso externo só via túnel SSH e interface Next.js, interligados como ecossistema de microsserviços.",
-    imagem: "/placeholder.svg?height=200&width=300",
+    imagem: "/projects/auth-ecosystem.svg",
     tecnologias: ["NestJS", "TypeScript", "Next.js", "PostgreSQL", "Docker", "DDD"],
     github: "https://github.com/Joannegton/auth",
     demo: "https://github.com/Joannegton/auth",
@@ -33,7 +33,7 @@ const novosProjetos = [
     titulo: "Marketplace Multi-ONG",
     descricao:
       "Marketplace multi-ONG com catálogo, pedidos e gestão para organizações sociais.",
-    imagem: "/placeholder.svg?height=200&width=300",
+    imagem: "/projects/marketplace-multi-ong.svg",
     tecnologias: ["TypeScript", "NestJS", "React", "PostgreSQL"],
     github: "https://github.com/Joannegton/marketplace-multi-ong",
     demo: "https://github.com/Joannegton/marketplace-multi-ong",
@@ -45,7 +45,7 @@ const novosProjetos = [
     titulo: "SpeakRooms — Plataforma de conversação",
     descricao:
       "Plataforma de salas de conversação full-stack, com ambiente reproduzível via Docker Compose.",
-    imagem: "/placeholder.svg?height=200&width=300",
+    imagem: "/projects/speakrooms.svg",
     tecnologias: ["TypeScript", "React", "Node.js", "Docker Compose"],
     github: "https://github.com/Joannegton/SpeakRooms-FullStack",
     demo: "https://github.com/Joannegton/SpeakRooms-FullStack",
@@ -57,7 +57,7 @@ const novosProjetos = [
     titulo: "botFinancaSheet",
     descricao:
       "Bot de finanças pessoais integrado a planilhas, para registrar e acompanhar gastos.",
-    imagem: "/placeholder.svg?height=200&width=300",
+    imagem: "/projects/botfinancasheet.svg",
     tecnologias: ["TypeScript", "Node.js", "APIs REST"],
     github: "https://github.com/Joannegton/botFinancaSheet",
     demo: "https://github.com/Joannegton/botFinancaSheet",
@@ -69,7 +69,7 @@ const novosProjetos = [
     titulo: "Este portfólio (joannegton.com)",
     descricao:
       "Next.js 15 + TypeORM + PostgreSQL + JWT, CMS com admin próprio, deploy em cluster K3s próprio com Traefik, Cloudflare Tunnel e CI/CD no GitHub Actions.",
-    imagem: "/placeholder.svg?height=200&width=300",
+    imagem: "/projects/portifolio.svg",
     tecnologias: ["Next.js", "TypeScript", "PostgreSQL", "Kubernetes", "Docker", "CI/CD"],
     github: "https://github.com/Joannegton/portifolio",
     demo: "https://joannegton.com",
